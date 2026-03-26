@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cin/cin.vcxproj" Id="e9fafbd2-140b-44b6-aaa3-c43c99024672" />
+  <Project Path="cin2/cin2.vcxproj" Id="d7217e2f-a424-47a8-a086-b3625f1751c9" />
+  <Project Path="getline/getline.vcxproj" Id="e7ad88db-07da-42c1-b378-09a7e2c4d2c4" />
+  <Project Path="password/password.vcxproj" Id="61528c90-0039-48bd-97c3-065c0a340826" />
+  <Project Path="simpleC++/simpleC++.vcxproj" Id="eac83f5d-cc1d-484f-b9b6-9b3006962eff" />
+</Solution>

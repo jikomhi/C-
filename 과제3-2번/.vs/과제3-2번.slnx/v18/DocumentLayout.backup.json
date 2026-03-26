@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jikom\\HSU\\2-1\\\uAC1D\uCCB4\uC9C0\uD5A5\uC5B8\uC5B41\\\uACFC\uC81C3-2\uBC88\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87F5577B-318B-433B-ABB0-0173CB701B26}|\uACFC\uC81C3-2\uBC88\\\uACFC\uC81C3-2\uBC88.vcxproj|C:\\Users\\jikom\\HSU\\2-1\\\uAC1D\uCCB4\uC9C0\uD5A5\uC5B8\uC5B41\\\uACFC\uC81C3-2\uBC88\\\uACFC\uC81C3-2\uBC88\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{87F5577B-318B-433B-ABB0-0173CB701B26}|\uACFC\uC81C3-2\uBC88\\\uACFC\uC81C3-2\uBC88.vcxproj|solutionrelative:\uACFC\uC81C3-2\uBC88\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\jikom\\HSU\\2-1\\\uAC1D\uCCB4\uC9C0\uD5A5\uC5B8\uC5B41\\\uACFC\uC81C3-2\uBC88\\\uACFC\uC81C3-2\uBC88\\main.cpp",
+              "RelativeDocumentMoniker": "\uACFC\uC81C3-2\uBC88\\main.cpp",
+              "ToolTip": "C:\\Users\\jikom\\HSU\\2-1\\\uAC1D\uCCB4\uC9C0\uD5A5\uC5B8\uC5B41\\\uACFC\uC81C3-2\uBC88\\\uACFC\uC81C3-2\uBC88\\main.cpp*",
+              "RelativeToolTip": "\uACFC\uC81C3-2\uBC88\\main.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-21T07:03:12.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
